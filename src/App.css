@@ -1,0 +1,25 @@
+@media print {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+  
+  .no-print {
+    display: none;
+  }
+}
+
+/* Ensure proper scaling */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Custom border width */
+.border-3 {
+  border-width: 3px;
+}
